@@ -10,7 +10,7 @@ axum-server = "0.7.2"
 buffa = { version = "0.3", features = ["json"] }
 clorinde = { path = "clorinde", features = ["deadpool"] }
 connectrpc = { version = "0.3", features = ["axum", "client"] }
-deadpool-postgres = "0.14"
+deadpool-postgres = "0.15"
 env_logger = "0.11.8"
 function_name = "0.3.0"
 http-body = "1"
